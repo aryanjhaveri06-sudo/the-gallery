@@ -1,8 +1,24 @@
 {
- "generated_at": "2026-12-03T01:41:50+00:00",
+ "generated_at": "2026-12-03T21:25:11+00:00",
  "on_market": [
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
+   "source": "www.pib.gov.in",
+   "headline": "India Biennale 2026",
+   "why": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15VFJsQmo3NWpUZTY0R0Z2VzQyaXFNd1pRUk1xM0U2YUgyek4zZktRVWg4eTBOUnNnTXlpazNJNjA4eGF3YTMzNWVMN2FIWHRzMkJNYWNXMHotQkR4RWREcUJaMWVBckI0bTJYM0g4SWxLd0Y4cnVpWi04QQ?oc=5",
+   "image": null
+  },
+  {
+   "date": "2026-12-03",
+   "source": "The Hindu",
+   "headline": "Aruna Sairam on opening up her playlist and stepping beyond the stage",
+   "why": "At 74, Aruna Sairam continues to explore new musical worlds as she curates Indian music at Serendipity Arts Festival in Goa",
+   "url": "https://www.thehindu.com/entertainment/music/aruna-sairam-carnatic-music-serendipity-arts-festival/article71708273.ece",
+   "image": "https://th-i.thgim.com/public/incoming/flyd9z/article71750823.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-11-27T182426.338.jpg"
+  },
+  {
+   "date": "2026-12-03",
    "source": "The Hindu",
    "headline": "India Biennale 2026 | “It’s a wedding on steroids”",
    "why": "Government participation and Delhi’s famous heritage sites as venues, including 16th century fort Purana Qila, give this Biennale an extra edge. A…",
@@ -11,26 +27,10 @@
   },
   {
    "date": "2026-12-02",
-   "source": "Vogue India",
-   "headline": "10 new art shows in India we’re excited about this December",
-   "why": "",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03TWJ5NjdRVTJ1UFJYakNtYkoxWUNueGl1TVFnMTJ6X0s4dVlINzJQa2JIZGxyWEYtNTh6V2pLNGpqRFVEWDA2WDVNamp0bG85d2VCVlk5ekZRRTB2SV80MVlLaF8ybmlkMGRERnltRmFqQzA?oc=5",
-   "image": null
-  },
-  {
-   "date": "2026-12-02",
    "source": "Bold Outline",
    "headline": "AstaGuru Marks Its Singapore Exhibition Debut with Thota Vaikuntam’s Inner Sanctum",
    "why": "",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGE1bHpRaVBaNmJrdG13VFZlTzQ4Tnl2U2NkOW9WcHJablpacGFmQ0xEMmlMeXExdV9acjFDZzhwTjdQZTdCanY0TTNZdjFBYm9QQWJrMHVwRFdzdWs0QXdXRDk4ZjNtN21UQXNjRUxndXFSSjBUa3A0ZklHdFQ4QnBTalBBYlNLNDNyczliMV9Kck8yMDZTcVlqMmJyZURzLUIxSXFzNUs?oc=5",
-   "image": null
-  },
-  {
-   "date": "2026-12-02",
-   "source": "DD News",
-   "headline": "Union Minister Jual Oram inaugurates Tribes Art Fest 2026 in Delhi, showcasing over 30 tribal art forms",
-   "why": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkowbGF1LWNNZGIzbktraDZqdVFMcTdzLS05eG5LcFVmOVpOQk9Ja19EdFdoU3liemJnSWZxNnc4eVpaQ2hqTlktTU9NTnBtOUVpYlNLTWI2LWJsejQ2NGVVclhMUmQxVWx6OWRQdHpOODUwVTRENWluZDRIYm1hem5YZmRVUHpDY3hWS3lPbHkxUG5OUkxzdmR6aEluWFlMY0JiY2ZoSFA3MF9XX283Y1Q2N2p0ZlJDM0o3T1N0T0FUY3RTSllN?oc=5",
    "image": null
   },
   {
@@ -51,6 +51,14 @@
   },
   {
    "date": "2026-12-02",
+   "source": "Caleidoscope",
+   "headline": "AstaGuru Presents Thota Vaikuntam’s Inner Sanctum Solo Exhibition in Singapore",
+   "why": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNXQ3S1lMVUllTHVPWGlaVm1XQ3FQY093SjRnTEFZcnhhd2xsQTE0dDJNOVFSM0c4UHQ0Y2VhYktGRzg4TzhoNVE4TkhjWWpBQVBwdk85OUVGdEo2bW1IYUtzYlBNZGdGczNxUUM5ODNWeG9iTkV1OUtTenpjcVU5MVZnYTUzMVNkVzdnNWpsdmlRY0NnVmR2SVlUc1FNTlUyREg0QnNMcFdKMjZHZUlfdjZ3?oc=5",
+   "image": null
+  },
+  {
+   "date": "2026-12-02",
    "source": "The Hindu",
    "headline": "Artist Maredu Ramu on the absence of nature in an urban landscape",
    "why": "A Sequence of Memories Within by artist Maredu Ramu from Hyderabad is underway in Bengaluru",
@@ -58,11 +66,11 @@
    "image": "https://th-i.thgim.com/public/incoming/h3izze/article71767744.ece/alternates/LANDSCAPE_1200/32360.jpg"
   },
   {
-   "date": "2026-11-28",
-   "source": "The Times of India",
-   "headline": "Four masters of modern art feature in Bengal Biennale",
+   "date": "2026-12-01",
+   "source": "Time Out Worldwide",
+   "headline": "See never-before-shown works at Art & Beyond, a new Delhi art gallery",
    "why": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmVVN2xnM014RUx4cGQyV1NIa0NJWkpSd2lVVEl3UzFqek40MkVJMjdYLXd1MHMxdUU0ZEtwN0ZvNUdhNFA0akhqdVBIV1dwUkwxNW9acDJBZUFmSERKY0dkOTRTSVppcmYtdkRCWFEwc1c0akEycHJwQ1ctWG4wY1FxNEp3RnNIR25mTWh4YnI0N0JUOGZrU2hxSWIxX3RrbUt1aTE3M0RxSXIyMWY4bEF0TE1sU0pqWW9raW5XcnpCdjhZZWpjMHpna1bSAcwBQVVfeXFMT1ZlVTdsZzNNeEVMeHBkMldTSGtDSVpKUndpVVRJd1MxanpONDJFSTI3WC13dTBzMXVFNGRLcDdGbzVHYTRQNGpIanVQSFdXcFJMMTVvWnAyQWVBZkhESmNHZDk0U0laaXJmLXZEQlhRMHNXNGpBMnBycENXLVhuMGNRcTRKd0ZzSEduZk1oeGJyNDdCVDhma1NocUliMV90a21LdWkxNzNEcUlyMjFmOGxBdExNbFNKallva2luV3J6QnY4WWVqYzB6Z2tW?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWpTX1JMX1FTZ2pJb2xzYXVJY3ZvdHlzaXlPcEdiSzFmdGRJbXdleFRkYVRERVl6TWhpRmhia05VOTBKZUh1Y3YyRTZIaWloMTllWUp6VVIwMnQ0SlhlZGIxSjItdDl3TUE1LUd5ZzVDOFAtZVA2aWozN25wUlpGbDBLY0NZeXFRNXcwUm9mSGxGV2FPRXJ4aFhZZ29jcm1YdGdtQjRaU2U?oc=5",
    "image": null
   },
   {
@@ -74,12 +82,12 @@
    "image": null
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-25",
    "source": "The Hindu",
-   "headline": "Aruna Sairam on opening up her playlist and stepping beyond the stage",
-   "why": "At 74, Aruna Sairam continues to explore new musical worlds as she curates Indian music at Serendipity Arts Festival in Goa",
-   "url": "https://www.thehindu.com/entertainment/music/aruna-sairam-carnatic-music-serendipity-arts-festival/article71708273.ece",
-   "image": "https://th-i.thgim.com/public/incoming/flyd9z/article71750823.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-11-27T182426.338.jpg"
+   "headline": "NK Baskaran and Nelson Kennedy showcase landscapes and abstract art at Lalit Kala Akademi, Chennai",
+   "why": "From misty landscapes to bold abstract forms, explore two distinct artistic practices at Lalit Kala Akademi till November 28",
+   "url": "https://www.thehindu.com/entertainment/art/nk-baskaran-and-nelson-kennedy-showcase-landscapes-and-abstract-art-at-lalit-kala-akademi-chennai/article71737908.ece",
+   "image": "https://th-i.thgim.com/public/news/national/karnataka/i5wuo3/article71737909.ece/alternates/LANDSCAPE_1200/1001649743%201.jpg"
   },
   {
    "date": "2026-11-22",
@@ -88,112 +96,104 @@
    "why": "",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0Y0RjlJMWxOY3pRaDE3ZnlMRzVTallBM1lTY0JCb1M2LVdva1pHZlBCSURqTHktWEhFdGNRUG81c1BuRFhLanctTlpoSWlpOWFxQU9tbks2Q1c4d09zRGtld2FXYmJGWGRpblNtbjY0MF8wdDRwZGtOSkRUVXkzZzNQNE44dV9nbHg4Rk1JaGdvNmpkVWJraUVKMnR0NW1UREZiVGZWaU1UeXI1dkJoMy1PQjZ0Y2lrM21yREdfSGozWHBfdEhhc3JsUTlycHdlSWfSAdcBQVVfeXFMTWpfX3RJQXFUbjhXeEY0Y1R6SGJ4dFdjcU5WVkZ6elZCUkZuUGp6eVpzZjBXSWdRNmhKTWNySGRiME1tT0p0YzM1SzNWWHEta0pXSXJXOFlVb0R6bnU4X2FuX0hzbnZoS29kQU1VOU0tU1dSbERTQ3hKWjhaRHpBZnlqVWYwRGQ0bmpsSnYxVGlhSVdqNmZHM1IxNGRQbmoyRmJlV2ZRUllmMmt1emd6dnBPY29Fb3dCbFV3RG1UODlHdXB6N05kODdfWEJCOTRSZVRuWU9BeUU?oc=5",
    "image": null
-  },
-  {
-   "date": "2026-11-18",
-   "source": "Local Samosa",
-   "headline": "In a Record Breaking Year for Indian Art Sales, CIMA Art Mela has Let Newest Collectors Buy Original Work From Rs. 5000",
-   "why": "",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VTGZVaEdrR0drTHVNLTdIMWdNd0lwZW1Cb1c5V0VTZHJlM3RyZjN5LUtaX19kU09qeTBoaXd5Nkg4aGV1VXBlMHlrNFJIaXlXazVhSzM5bndJQUZ1cjNlSHJ6cHZkVUZoclBXN1FWYlJEMGvSAXNBVV95cUxNVUxmVWhHa0dHa0x1TS03SDFnTXdJcGVtQm9XOVdFU2RyZTN0cmYzeS1LWl9fZFNPankwaGl3eTZIOGhldVVwZTB5azRSSGl5V2s1YUszOW53SUFGdXIzZUhyenB2ZFVGaHJQVzdRVmJSRDBr?oc=5",
-   "image": null
   }
  ],
  "wider": [
   {
    "date": "2026-12-03",
    "source": "ARTnews",
-   "headline": "Art Basel Miami Beach Opens With Familiar Art, a Slow Pace, and a Different Kind of Buyer",
-   "why": "The vibe on the floor at Art Basel felt most akin to a clearing of a given gallery’s inventory in order to make sure the balance sheets break even.",
-   "url": "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/",
-   "image": "https://www.artnews.com/wp-content/uploads/2026/12/Fair_2026_ABMB_Sebastiano_Pellion_11.jpg?w=1024"
+   "headline": "Settling One Vacancy, Smithsonian Taps Insider to Lead African American History Museum",
+   "why": "Shanita Brackett takes the helm as Secretary Lonnie Bunch, the museum's founding director, prepares to depart the Smithsonian.",
+   "url": "https://www.artnews.com/art-news/news/smithsonian-african-american-history-museum-director-shanita-brackett-1234809003/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-2297337225.jpg?w=1024"
+  },
+  {
+   "date": "2026-12-03",
+   "source": "ARTnews",
+   "headline": "Zero 10: Somewhere Between the Matrix and Disneyland at Art Basel Miami Beach",
+   "why": "Somewhere between a technology showcase and an amusement park, Zero 10 offers plenty of novelty, a few questionable screensavers, and some genuinely…",
+   "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-zero-10-digital-ai-art-1234809019/",
+   "image": "https://www.artnews.com/wp-content/themes/vip/pmc-artnews-2019/assets/public/lazyload-fallback.gif"
+  },
+  {
+   "date": "2026-12-03",
+   "source": "Artforum",
+   "headline": "Ming Wong Receives Singapore’s Prestigious 2026 Cultural Medallion",
+   "why": "The National Arts Council of Singapore has named multimedia artist Ming Wong a recipient of the Cultural Medallion, the country’s highest arts award…",
+   "url": "https://www.artforum.com/news/ming-wong-receives-singapores-2026-cultural-medallion-1234765101/",
+   "image": "https://www.artforum.com/wp-content/uploads/2026/12/mingwong.jpg?w=650"
+  },
+  {
+   "date": "2026-12-03",
+   "source": "Artforum",
+   "headline": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
+   "why": "The Smithsonian today announced Shanita Brackett as the new permanent director of its National Museum of African American History and Culture…",
+   "url": "https://www.artforum.com/news/shanita-brackett-leads-smithsonian-african-american-museum-1234765082/",
+   "image": "https://www.artforum.com/wp-content/uploads/2026/12/Shanita-Brackett-Official-Headshot-.jpeg?w=650"
+  },
+  {
+   "date": "2026-12-03",
+   "source": "The Art Newspaper",
+   "headline": "In pictures: a sculptural menagerie at Art Basel Miami Beach",
+   "why": "Our pick of all things animal around this year's fair",
+   "url": "https://www.theartnewspaper.com/2026/12/03/in-pictures-a-sculptural-menagerie-at-art-basel-miami-beach",
+   "image": "https://cdn.sanity.io/images/cxgd3urn/production/af6e6040b9861944ee566416599f47efaa05a6cc-3600x2400.jpg?w=140"
+  },
+  {
+   "date": "2026-12-03",
+   "source": "ARTnews",
+   "headline": "British Family Returns 2,350-Year-Old Sarcophagus Lid to Egypt",
+   "why": "The artifact was officially handed over to Egypt’s Ministry of Tourism and Antiquities during a ceremony on December 1.",
+   "url": "https://www.artnews.com/art-news/news/uk-family-returns-sarcophagus-lid-egypt-1234809022/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/12/925880987_1138341942166837_6924395374429440634_n.jpg?w=1024"
+  },
+  {
+   "date": "2026-12-03",
+   "source": "ARTnews",
+   "headline": "Why Do Dealers Rank So Low on ArtReview’s ‘Power 100’ List?",
+   "why": "Not a single dealer appears in the top 50 on this year's edition.",
+   "url": "https://www.artnews.com/art-news/news/artreview-power-100-list-dealers-rank-low-1234809014/",
+   "image": "https://www.artnews.com/wp-content/uploads/2020/04/hauseraer.jpg?w=800"
   },
   {
    "date": "2026-12-03",
    "source": "artnet News",
-   "headline": "Mark Zuckerberg, Ivanka Trump Do Art Basel Miami Beach, as Basquiat, Brown Go Big",
-   "why": "Art is selling, and the gang's (almost) all here! Capitol One, Zyn, and Prada are in on the action. The post Mark Zuckerberg, Ivanka Trump Do Art…",
-   "url": "https://news.artnet.com/market/art-basel-miami-beach-report-2026-2844638",
+   "headline": "Ron Nagle, Whose Tiny Ceramics Had a Large Impact, Dies at 87",
+   "why": "The artist's sly, seductive sculptures helped elevate ceramics from craft to contemporary art. The post Ron Nagle, Whose Tiny Ceramics Had a Large…",
+   "url": "https://news.artnet.com/art-world/ron-nagle-cermacist-died-obit-2844926",
    "image": null
   },
   {
-   "date": "2026-12-02",
-   "source": "Artforum",
-   "headline": "Bennett College Elicits Controversy in Sale of Aaron Douglas Painting of Harriet Tubman",
-   "why": "Bennett College, a historically Black women’s college in Greensboro, North Carolina, has auctioned off a painting of Underground Railroad leader…",
-   "url": "https://www.artforum.com/news/bennett-college-aaron-douglas-painting-of-harriet-tubman-1234765043/",
-   "image": "https://www.artforum.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-6.04.17-PM.png?w=650"
-  },
-  {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "source": "ARTnews",
-   "headline": "Notre-Dame de Paris to Unveil New, Controversial Stained-Glass Windows by Claire Tabouret",
-   "why": "Installing the contemporary windows have \"in no way weakened\" the Venice Charter, despite their replacement of 19th-century originals by…",
-   "url": "https://www.artnews.com/art-news/news/notre-dame-de-paris-unveil-stained-glass-windows-claire-tabouret-1234808830/",
-   "image": "https://www.artnews.com/wp-content/uploads/2025/12/GettyImages-2250115218.jpg?w=1024"
+   "headline": "880-Pound Bronze Statue of Orpheus Stolen From Public Park in France",
+   "why": "The statue is worth $432,500, according to French police.",
+   "url": "https://www.artnews.com/art-news/news/bronze-statue-orpheus-stolen-park-grenoble-france-1234809007/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/12/orpheus.jpg?w=1024"
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "source": "ARTnews",
-   "headline": "Warren Buffet Has Died at 96—He Famously Said Art Is a Terrible Investment",
-   "why": "The legendary billionaire investor used the Mona Lisa to explain why art is a bad investment.",
-   "url": "https://www.artnews.com/art-news/market/warren-buffet-death-art-bad-investment-mona-lisa-1234808607/",
-   "image": "https://www.artnews.com/wp-content/uploads/2026/12/1329462-e1796230065236.jpg?w=1024"
+   "headline": "Trump’s Library Foundation Eyes Buying Historic Red Cross Building That Would Give It a Full City Block",
+   "why": "The building in Washington, D.C., was granted by Congress in 1913.",
+   "url": "https://www.artnews.com/art-news/news/trump-library-foundation-red-cross-building-1234808996/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-458050472.jpg?w=1024"
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "source": "ARTnews",
-   "headline": "After a Decade-Long Fight, Barcelona’s MNAC Finally Gives Up Sijena Murals",
-   "why": "The restitution follows a court order issued in 2025.",
-   "url": "https://www.artnews.com/art-news/news/sijena-murals-returned-mnac-1234808742/",
-   "image": "https://www.artnews.com/wp-content/uploads/2025/07/GettyImages-2216752914.jpg?w=1024"
+   "headline": "Rodin ‘Thinker’ Discovered in Swiss Apartment Heads to Auction with $8 M. Estimate",
+   "why": "The Piguet cast was made in 1919, two years after Rodin's death.",
+   "url": "https://www.artnews.com/art-news/news/rodins-the-thinker-hits-auction-for-8-million-1234808983/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-632083184.jpg?w=1024"
   },
   {
-   "date": "2026-12-02",
-   "source": "artnet News",
-   "headline": "Elias Crespin Turns Time Into Sculpture, One Thread at at Time",
-   "why": "The artist and trained computer engineer’s first solo show in Miami brings together 21 electrokinetic sculptures. The post Elias Crespin Turns Time…",
-   "url": "https://news.artnet.com/art-world/elias-crespin-ascaso-gallery-2842085",
-   "image": null
-  },
-  {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "source": "ARTnews",
-   "headline": "Artist and Filmmaker Clément Cogitore to Represent France at the 2028 Venice Biennale",
-   "why": "Cogitore will also have a large solo show of his artworks at the Jeu de Paume in Paris from January to May, 2028, which he is curating alongside…",
-   "url": "https://www.artnews.com/art-news/news/artist-and-filmmaker-clement-cogitore-to-represent-france-at-the-2028-venice-biennale-1234808618/",
-   "image": "https://www.artnews.com/wp-content/uploads/2026/12/split-image-1000-5.jpg?w=1000"
-  },
-  {
-   "date": "2026-12-02",
-   "source": "artnet News",
-   "headline": "Rodin ‘Thinker’ Found in Swiss Apartment Poised for $8M Auction",
-   "why": "Iterations of the sculptor's famed work rarely go under the gavel. The post Rodin ‘Thinker’ Found in Swiss Apartment Poised for $8M Auction appeared…",
-   "url": "https://news.artnet.com/market/rodin-thinker-piguet-auction-2844486",
-   "image": null
-  },
-  {
-   "date": "2026-12-02",
-   "source": "Artforum",
-   "headline": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
-   "why": "Dane-zaa artist Brian Jungen, known for transforming contemporary mass-produced goods into sculptures and installations resembling traditional…",
-   "url": "https://www.artforum.com/news/brian-jungen-will-represent-canada-at-2028-venice-biennale-1234764978/",
-   "image": "https://www.artforum.com/wp-content/uploads/2026/12/Brian-Jungen_Photo-by-Lucy-Raven.jpg?w=650"
-  },
-  {
-   "date": "2026-12-02",
-   "source": "ARTnews",
-   "headline": "Why Did This Louis XV Soup Tureen Just Sell for $15.8 M.?",
-   "why": "It's not just any tureen.",
-   "url": "https://www.artnews.com/art-news/market/why-did-this-louis-xv-soup-tureen-just-sell-for-12-million-1234808621/",
-   "image": "https://www.artnews.com/wp-content/uploads/2026/12/GettyImages-2305984521.jpg?w=1024"
-  },
-  {
-   "date": "2026-12-02",
-   "source": "Artforum",
-   "headline": "Andy Warhol Foundation Names 2026 Arts Writers Grant Recipients",
-   "why": "The Andy Warhol Foundation has announced the 2026 recipients of its Arts Writers Grants. The New York–based organization will distribute a total of…",
-   "url": "https://www.artforum.com/news/warhol-foundation-names-2026-arts-writers-grant-recipients-1234764989/",
-   "image": "https://www.artforum.com/wp-content/uploads/2026/12/warhol-foundation-2026.jpg?w=650"
+   "headline": "MoMA’s Sarah Suzuki, Who Led a Celebrated Rehang, Picked to Direct MCA Chicago",
+   "why": "She takes the reins from longtime leader Madeleine Grynsztejn.",
+   "url": "https://www.artnews.com/art-news/news/sarah-suzuki-mca-chicago-director-1234808564/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/12/f-26.11.24_Sarah76356-copy.jpg?w=1024"
   }
  ]
 }
