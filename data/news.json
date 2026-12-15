@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:48:29+00:00",
+ "generated_at": "2026-12-15T22:46:54+00:00",
  "on_market": [
   {
    "date": "2026-12-15",
@@ -35,14 +35,6 @@
   },
   {
    "date": "2026-12-13",
-   "source": "Rapid City Journal",
-   "headline": "PHOTOS: 7th annual Black Hills Indian Artist Market and Fashion Show",
-   "why": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamR5SC1VZm5HazltbWlJRlYtQXVGblpib0FpeS1kNVVROWxUaGplNURvbGNPaDM1d2JqRFdBVVE4c253VUllSXNEazJaRExteWZMOTRUOWtSWmZNM0VlTUxuWG1wUXFRYUFyVnhfa21QWS05a1BDRHptNlNVSmZMdzViZFlVRTV4TXRCaHo3Tmhnb2JmNXpv?oc=5",
-   "image": null
-  },
-  {
-   "date": "2026-12-13",
    "source": "Deccan Herald",
    "headline": "Bangalore Literature Festival: Karnataka’s artists must find place in textbooks, say panelists",
    "why": "",
@@ -56,6 +48,14 @@
    "why": "Two artists from Bengaluru, using different media, showcase their idea of movement as a concept",
    "url": "https://www.thehindu.com/entertainment/art/the-measure-of-movement-at-bengalurus-kynkyny-charts-human-emotion/article71787503.ece",
    "image": "https://th-i.thgim.com/public/incoming/wdea7y/article71798647.ece/alternates/LANDSCAPE_1200/DMY4186_Dimpy%20Menon_12%20x%2017.5%20x%2016%20inches_Dreamscape_Bronze%20Sculpture%201.jpg"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Bharat24live",
+   "headline": "Indian Biennale 2026: Celebrating the Masters of Indian Modern Art and Those Who Preserved Their Legacy",
+   "why": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNkp3WWRZNHlmM0pyaGlnVXZPSEEybXhSRVQ0VFlpbzZubzRhVDl6ZFZ4SWFwdWlaX0hEck85V192Y3B5eXFuem03ODNvOWpsd2dtSVR3eVVsbHVqeERUejV2N0p4RzYtcnl5dVpzSFRLa21GUHpLLXlYR05XaGFlbXdDOFlFSkZfZ1dDUk84ZHpKd1ZlUFhwckxpTWprVGszYXZld1kyUTdBR245dWo0YnlzLWJqaW8?oc=5",
+   "image": null
   },
   {
    "date": "2026-12-10",
@@ -90,11 +90,11 @@
    "image": null
   },
   {
-   "date": "2026-11-28",
-   "source": "Hindustan Times",
-   "headline": "Mumbai taught me how to think on my feet, says Christie’s new APAC president | Mumbai news",
+   "date": "2026-11-25",
+   "source": "Taiwan News",
+   "headline": "AstaGuru Marks Its Singapore Exhibition Debut with Thota Vaikuntam's Inner Sanctum",
    "why": "",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3ppRTlnaUIzVXFlRnY1akEyWHVRR2hEV1FHZkt0TzBsNjk2SjNfSTM2VGVnTFhZNC1wbDltbDBwaDVWblhONkVjYmVIdk0wTHkyekUzRFdnLTJxU2sxd2JSR2RFN0tLYlAxdkFodVhWLURNZUxCUzI5QjZtQ1B3NnNKOE1fSUEzdlZ4ZEttME50Q2I0SERFMllSUVp4QXdrNGlyVTZsVFBUd0ppM1NILVlRN3ZSaHRmbC1PVnNpNjdic2xIRkxmcV81X29FcnRzdVZnV2F4VjRGS0lPR1dr0gHkAUFVX3lxTFA3YWR5cXNQMmNwY0IyM2llUWk1eEw0WjB4eld2SUFxRENubmxTbS1vNVpaNHVOQ1QzS3JTNTdoNWJ4TnFUazdlR1ExVUthcmFFZnJUMHNmSkM4bFltbnJTNGFGVExrYm94QVNzNF9TVmFVekZvQjYwdmVFQjhRRTBpTWRzRHB5WFNnV3YwME9ld1VKcGY2LXBPUlc1ZWRhUlF0NGFYbjNNampabW5Eak1BUnJ6cG9IOWI3eHM3VEhVUTlVcEMyNllKb3VnNUhLV1BiUDZRU2lxZ3VadnUzeTNYRFlpYQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55Q1JJNWpNNDBsMC0zcTZBME55d3VaMHFhWjU1ZTNuOXZlSUM0anJpMEh6TXFiS1FMV045dzcxYVppbHBhVDBYblVrd3ZrbEpDQUtONmtVLXA?oc=5",
    "image": null
   }
  ],
@@ -102,98 +102,98 @@
   {
    "date": "2026-12-15",
    "source": "ARTnews",
-   "headline": "Is Caspar David Friedrich’s Most Famous Painting Really His?",
-   "why": "A two-part investigation by a German podcast revives questions about the attribution of Wanderer above the Sea of Fog .",
-   "url": "https://www.artnews.com/art-news/news/caspar-david-friedrich-wanderer-sea-of-fog-attribution-1234810637/",
-   "image": "https://www.artnews.com/wp-content/uploads/2024/04/Caspar-David-Friedrich_Wanderer-�ber-dem-Nebelmeer_um-1817.jpeg?w=940"
-  },
-  {
-   "date": "2026-12-15",
-   "source": "artnet News",
-   "headline": "Historic Judy Chicago Sculpture Heads to San Francisco",
-   "why": "Plus, now you can get legally married at Stonehenge, a Frieze co-founder's new venture, and other art world matters. The post Historic Judy Chicago…",
-   "url": "https://news.artnet.com/artnet-bulletin/judy-chicago-bulletin-dec-15-2849486",
-   "image": null
-  },
-  {
-   "date": "2026-12-15",
-   "source": "artnet News",
-   "headline": "Lisa Bradley Paints What Words Can’t Describe",
-   "why": "“Beyond Luminosity” at the Delaware Museum of Art showcases 10 large-scale paintings and eight works on paper, all presented together for the first…",
-   "url": "https://news.artnet.com/art-world/lisa-bradley-delaware-museum-of-art-2848191",
-   "image": null
-  },
-  {
-   "date": "2026-12-15",
-   "source": "ARTnews",
-   "headline": "After 12 Years Directing the Cleveland Museum of Art, William Griswold To Retire, Having Raised Millions and Seen a Painting on a Bridgerton Wall",
-   "why": "In June, Griswold launched a $600 million fundraising campaign, the largest in the museum’s over-century-long history.",
-   "url": "https://www.artnews.com/art-news/news/cleveland-museum-art-director-william-griswold-to-retire-1234810514/",
+   "headline": "David Letterman’s Favorite Artist Is Gerhard Richter, And Other Things We Learned From His New Museum Appearance",
+   "why": "Visiting Tate Modern, Letterman asked the prices on the Richters, and lost interest when he got the answer.",
+   "url": "https://www.artnews.com/art-news/news/david-letterman-favorite-artist-gerhard-richter-new-museum-1234810787/",
    "image": "https://www.artnews.com/wp-content/themes/vip/pmc-artnews-2019/assets/public/lazyload-fallback.gif"
   },
   {
    "date": "2026-12-15",
-   "source": "artnet News",
-   "headline": "This Tiny Hippo Could Fetch $2.5M at Auction",
-   "why": "The 4,000-year-old ancient Egyptian figurine, on loan to the Brooklyn Museum since 1948, is heading to Sotheby's in February. The post This Tiny…",
-   "url": "https://news.artnet.com/market/sothebys-guennol-hippo-auction-2849695",
-   "image": null
-  },
-  {
-   "date": "2026-12-15",
-   "source": "The Art Newspaper",
-   "headline": "Russian strikes destroy Ukrainian maritime museum, home to rare 18th-century Cossack boats",
-   "why": "The destruction of the museum in Zaporizhzhia follows previous strikes on two public buses in the same region",
-   "url": "https://www.theartnewspaper.com/2026/12/15/russian-strikes-destroy-ukrainian-maritime-museum-home-to-rare-18th-century-cossack-boats",
-   "image": "https://cdn.sanity.io/images/cxgd3urn/production/79c91b19a0d568260ef275eb9d6087fa2072666c-1200x1600.jpg?rect=0,200,1200,1038&w=140"
-  },
-  {
-   "date": "2026-12-15",
-   "source": "The Art Newspaper",
-   "headline": "‘I have seen the whole country energised to pursue political and economic reform’: photographer Liu Heung Shing on 50 years of transformation in China",
-   "why": "For his latest project, the Hong Kong-born artist has travelled 270,000km capturing the lives of people along the route of China’s Belt and Road…",
-   "url": "https://www.theartnewspaper.com/2026/12/15/photographer-liu-heung-shing-on-50-years-of-transformation-in-china-shenzhen",
-   "image": "https://cdn.sanity.io/images/cxgd3urn/production/03bcac2ecb5b9292fbba44447d63cbac6e7c8a05-809x1213.jpg?rect=0,118,809,1095&w=140"
+   "source": "ARTnews",
+   "headline": "Who’s Betting? A Dealer Responds to That New York Times Op-Ed",
+   "why": "Jeanne Greenberg Rohatyn responds to the latest hot take arguing that betting on art is good, actually.",
+   "url": "https://www.artnews.com/art-news/market/jeanne-greenberg-rohatyn-new-york-times-lindemann-oped-1234810781/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/05/kalshi.jpg?w=1024"
   },
   {
    "date": "2026-12-15",
    "source": "ARTnews",
-   "headline": "Two Clerics Suspected in Scythian Gold Smuggling Ring, Human Rights Groups Urging for the Release of Gao Zhen, and More: Morning Links for December 15, 2026",
-   "why": "Here's what we're reading this morning.",
-   "url": "https://www.artnews.com/art-news/news/art-news-morning-links-for-december-15-2026-1234810691/",
+   "headline": "Ukraine Says Moscow-Linked Priests Smuggled $1.1 M. in Scythian Gold to Spain",
+   "why": "An investigation has so far led to the recovery of 13 stolen treasures.",
+   "url": "https://www.artnews.com/art-news/news/ukraine-scythian-gold-smuggled-1234810772/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-4.07.55-PM.png?w=909"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "ARTnews",
+   "headline": "4,000-Year-Old Egyptian Hippo Figurine to Hit the Auction Block in February During Sotheby’s Masters Week",
+   "why": "The Guennol Hippopotamus is estimated to bring in $1.5-2.5 million.",
+   "url": "https://www.artnews.com/art-news/news/4000-year-old-egyptian-hippo-figurine-auction-sothebys-masters-week-1234810777/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/12/A-4000-Year-Old-Egyptian-Turquoise-Glazed-Faience-Figure-of-a-Hippopotamus-Courtesy-of-Sothebys.jpg?w=1024"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "Artforum",
+   "headline": "Li Zhongmou Named Director of the Hong Kong Palace Museum",
+   "why": "The West Kowloon Cultural District Authority (WKCDA) has named Li Zhongmou, an art historian specializing in ceramics, as the next director of the…",
+   "url": "https://www.artforum.com/news/li-zhongmou-named-director-of-hong-kong-palace-museum-1234765974/",
+   "image": "https://www.artforum.com/wp-content/uploads/2026/12/HKPM_Li-Zhongmou_Headshot.jpg?w=650"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "Artforum",
+   "headline": "Dark Entertainments",
+   "why": "The most monstrous offerings in film and television",
+   "url": "https://www.artforum.com/columns/dark-entertainments-year-in-review-2026-1234765930/",
+   "image": "https://www.artforum.com/wp-content/uploads/2026/12/MV5BMTNjMWQwNmUtZDE2Ny00Nzc2LTk1NmEtYzM2OTVjZmQ1Y2M4XkEyXkFqcGc@._V1_QL75_UX1050_-1.jpg?w=650"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "Artforum",
+   "headline": "Christian Extremists Vandalize Lubaina Himid and Magda Stawarska’s Installation in Paris",
+   "why": "An installation by the Turner Prize–winning artist Lubaina Himid and Polish artist and sound designer Magda Stawarska has been vandalized at the…",
+   "url": "https://www.artforum.com/news/extremists-vandalize-lubaina-himid-installation-in-paris-1234765946/",
+   "image": "https://www.artforum.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-3.30.53-PM.png?w=650"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "ARTnews",
+   "headline": "For Its 50th Anniversary, Christie’s Will Hold May Auctions in New York’s Iconic Rainbow Room",
+   "why": "Following a record-breaking year, Christie’s will mark its 50th anniversary in New York by moving its marquee spring auctions to the Rainbow Room.",
+   "url": "https://www.artnews.com/art-news/market/christies-rainbow-room-may-auctions-50th-anniversary-1234810765/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/12/PAU_Christies_View-2_Salesroom.jpg?w=1024"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "Artforum",
+   "headline": "Lauren Hinkson Will Oversee Dia’s Permanent Collection",
+   "why": "Dia Art Foundation has announced the appointment of Lauren Hinkson as director of collection, a newly created position that will see Hinkson managing…",
+   "url": "https://www.artforum.com/news/lauren-hinkson-will-oversee-dia-permanent-collection-1234765877/",
+   "image": "https://www.artforum.com/wp-content/uploads/2026/12/DIA-HEADSHOT2960.jpg?w=650"
+  },
+  {
+   "date": "2026-12-15",
+   "source": "ARTnews",
+   "headline": "Human Rights Groups and Family Implore Trump to Free Imprisoned Artist Gao Zhen During Talks with Chinese President Xi",
+   "why": "Gao Zhen, 70, is serving a three-year sentence for making sculptures satirizing Mao Zedong, and his health is deteriorating.",
+   "url": "https://www.artnews.com/art-news/news/imprisoned-artist-gao-zhen-trump-xi-g20-talks-1234810735/",
    "image": "https://www.artnews.com/wp-content/uploads/2024/09/Chrome_bust_of_Russian_Communist_leader_Vladimir_Lenin_in_West_Hollywood_California_LCCN2013631605-e1775246823888.jpg?w=1024"
   },
   {
    "date": "2026-12-15",
-   "source": "The Art Newspaper",
-   "headline": "Exhibiting in grandma’s house: new Taiwanese art fair pairs international contemporary art with local heritage",
-   "why": "The A Ma De Jia fair, open until 20 December, presents work from 16 galleries from Taiwan, Hong Kong and mainland China in historic buildings",
-   "url": "https://www.theartnewspaper.com/2026/12/15/exhibiting-grandmas-house-new-taiwanese-art-fair-pairs-international-contemporary-art-local-heritage",
-   "image": "https://cdn.sanity.io/images/cxgd3urn/production/739aa0e9c93836c5fb468a9066f7eed94ee1fe29-583x437.jpg?w=140"
+   "source": "ARTnews",
+   "headline": "With Help from UNESCO, French Couple Returns Four Looted Objects to Cambodia",
+   "why": "The items in question were purchased in Bangkok between 1987 and 1995.",
+   "url": "https://www.artnews.com/art-news/news/unesco-french-couple-returns-four-looted-objects-cambodia-1234810748/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/12/937461818_3582179831962808_3702535150217946268_n.jpeg?w=1024"
   },
   {
    "date": "2026-12-15",
-   "source": "The Art Newspaper",
-   "headline": "Latest Sotheby’s accounts reveal details of $909m Abu Dhabi investment",
-   "why": "Filings also show Sotheby’s London headquarters were remortgaged to the tune of £105m, with UK staff cuts costing the auction house almost £9m in…",
-   "url": "https://www.theartnewspaper.com/2026/12/15/latest-sothebys-accounts-reveals-details-of-909m-investment-by-abu-dhabi",
-   "image": "https://cdn.sanity.io/images/cxgd3urn/production/9eff623c6a4f718545c70f9542b7bab962db7fe9-2953x2215.jpg?w=140"
-  },
-  {
-   "date": "2026-12-15",
-   "source": "artnet News",
-   "headline": "Meet the Woman Behind Jorge Pérez’s Art Empire",
-   "why": "Patricia Garcia Velez Hanna joins Art Market Minute at Artnet Airwaves, our live event presented in partnership with Untitled Art, Miami Beach. The…",
-   "url": "https://news.artnet.com/multimedia/art-market-minute-dec-15-2-2849828",
-   "image": null
-  },
-  {
-   "date": "2026-12-14",
-   "source": "Artforum",
-   "headline": "Informa, Owner of Independent Art Fair, Adds Weapons Expo to Its Portfolio",
-   "why": "Global conglomerate Informa, which earlier this year purchased the operator of New York’s Independent Art Fair, has bought Clarion Events, organizer…",
-   "url": "https://www.artforum.com/news/informa-owner-of-independent-art-fair-buys-weapons-expo-1234765856/",
-   "image": "https://www.artforum.com/wp-content/uploads/2026/12/GettyImages-2233931640.jpg?w=650"
+   "source": "ARTnews",
+   "headline": "Sotheby’s UK Filings Shed New Light on Abu Dhabi’s $909 M. Investment",
+   "why": "The auction house’s latest UK filings also reveal the cost of staff cuts, a return to profitability in Britain, and the refinancing of its London…",
+   "url": "https://www.artnews.com/art-news/market/sothebys-abu-dhabi-adq-investment-financial-filings-1234810739/",
+   "image": "https://www.artnews.com/wp-content/uploads/2026/10/Sothebys_The-Breuer_2025_04.jpg?w=1024"
   }
  ]
 }
