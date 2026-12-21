@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-20T09:25:02+00:00",
+ "generated_at": "2026-12-21T00:31:59+00:00",
  "on_market": [
+  {
+   "date": "2026-12-20",
+   "source": "stupidDOPE",
+   "headline": "India Art Fair 2027 Dates, Venue, Exhibitors and Everything We Know",
+   "why": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWkJiWjZNd2JYVENtWTJhY1FLNzNvUHFPQjlEamgwdVNHX2NyS2xIUkppNUZjazZVeV93cHRFcThQczJ6U2JGWGFFVG54VkhuVjkzWEdGQ1J3UmJpTkVWWEhyUmZzRjFLRVJ3RkJjWXFtQi1CYjU1eHZfeHJQM3Q1MVNxd0xsU1pBcmFMMnkxbFRycEdaSDJ6RXhtbjQtcmlGbWJ1dXZ6c3QyUXpPQi1UVkpGbTlPZ0JjYmYybTRn?oc=5",
+   "image": null
+  },
+  {
+   "date": "2026-12-20",
+   "source": "CNBC TV18",
+   "headline": "From Parliament to India Gate, 15 artists paint Delhi's heritage, modern landmarks in NDMC camp",
+   "why": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUDc3al81ZHJheER4dnVBZUlmbENOcVpMd3M4Q1daOWo5UEtkUXIzd1JrRTl5dk13OURjcVRLek5adTlPUldFNS1EcTZyVTJTZU5tNUtNVTR4OTNudU1qXzRmSHlKYlYyNVFxaC04UXUySVY3VnctYUU4d2RidWV0X001MERmVWNOelhHMHlqVWpfNVdEZWZR0gGcAUFVX3lxTE05Y3VoenVJcFRINndMMTYtd2JVNWdRaUJhQ0hIdUJaSGFOaWlmYnNZOVo2WllZWFlBd3JHU2tjNVRoRVJ3al9telV2X2dBcHZUZnZUREhXajhKQ0kwQkdMWmxCMXg2ZkgyUGEzVFpkSkFMMlEwRFJqdVFmS2ZaVTNsUllXb1lNV1FaalJFWEhOSGhtU2YxcDJoME5neQ?oc=5",
+   "image": null
+  },
   {
    "date": "2026-12-19",
    "source": "The Hindu",
@@ -27,27 +43,11 @@
   },
   {
    "date": "2026-12-19",
-   "source": "Mid-Day",
-   "headline": "Keepers of the Canvas: How the Khullar Family Kept India’s Modernists Safe for a Century",
-   "why": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWdMc3lDX3BnQ0lMMEZDQWRsc19TYUJ0Tjk1YVp6TEpacHl0VVZxUXcyeFNSb2FaN2FmeUVGNW5TWVBEckJYRnQxU08zWUxxcEF6TWpnUWtUcUN3TEx3N2gyR2Q3UTZVeFNSdGhNalhxSE5FTzhSdm9sMWJoLTBTQmpXdUp4UEZfNVY0djB2TU5yX1M1dFc2dXRFNnNoTDJRSnhuSlgwbk8tZjlyQVU5V1pzMXc4WFJTMkhMVGdKNExfQk1JU0Z2WXR3?oc=5",
-   "image": null
-  },
-  {
-   "date": "2026-12-19",
    "source": "The Hindu",
    "headline": "Marking 2027 in art: Four homegrown Indian stationery labels with illustrated calendars for the New Year",
    "why": "Featuring Chennai-themed bookmark sets, hand-painted vintage trucks, and vibrant watercolours, these homegrown artists are reimagining how you track…",
    "url": "https://www.thehindu.com/life-and-style/marking-2027-in-art-four-homegrown-indian-stationery-labels-with-illustrated-calendars-for-the-new-year/article71825766.ece",
    "image": "https://th-i.thgim.com/public/life-and-style/fashion/10iyi0/article71825776.ece/alternates/LANDSCAPE_1200/flowers%20set%20bookmark%20mockup.jpeg"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Art Journal",
-   "headline": "India Unveils Plans for World’s Largest Museum in New Delhi",
-   "why": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYU1kUkhqZHUwTU1OMXVvLVpYR0RaMWFING9vcHpwcTdtRGZlX3owOUpmRDYxVXk1cGhMX3VaQW0zbXFGWVhQNzh4VTFzMWZaX0J3a3FpMTU2N05OaEZlanh2Ym9BUU1La09zTTltTnUyek5Ja0Jjby1qekxIdk9kSTc4MUJRbW5BUXRrNzBMNUZqcjlrX0c0ckN5UmQyUQ?oc=5",
-   "image": null
   },
   {
    "date": "2026-12-16",
@@ -99,6 +99,14 @@
   }
  ],
  "wider": [
+  {
+   "date": "2026-12-20",
+   "source": "ARTnews",
+   "headline": "John Berger’s Little-Known Art Takes Over Two Museums",
+   "why": "“Far from dragging politics into art,” Berger said, “art has dragged me into politics.”",
+   "url": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556/",
+   "image": "https://www.artnews.com/wp-content/themes/vip/pmc-artnews-2019/assets/public/lazyload-fallback.gif"
+  },
   {
    "date": "2026-12-19",
    "source": "ARTnews",
@@ -185,14 +193,6 @@
    "headline": "Phillips and Bonhams Post Billion-Dollar Year-End Results",
    "why": "Plus, Art Dubai and Outsider Art Fair release 2027 exhibitor lists while William Griswold retires after 12 years at Cleveland Museum of Art. The post…",
    "url": "https://news.artnet.com/market/phillips-bonhams-2026-results-2851393",
-   "image": null
-  },
-  {
-   "date": "2026-12-18",
-   "source": "artnet News",
-   "headline": "7 Artists Who Are Reimagining the Nude",
-   "why": "These contemporary artists, all on the Artnet Gallery Network, are pushing the nude beyond its fraught history toward liberation, celebration, and…",
-   "url": "https://news.artnet.com/art-world/artnet-gallery-network-contemporary-nudes-2844000",
    "image": null
   }
  ]
