@@ -1,6 +1,14 @@
 {
- "generated_at": "2026-12-28T00:52:04+00:00",
+ "generated_at": "2026-12-28T10:58:06+00:00",
  "on_market": [
+  {
+   "date": "2026-12-28",
+   "source": "Vogue India",
+   "headline": "This new luxury destination in Hyderabad is a collector's dream",
+   "why": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkdCcWFlOU56bllfZFQyeXhmNEN1VHZfNG5FYnQzejNDcDhHdkFWSzU3dmdPS2ozcG01SzROVUtvNEEwdjB4Qi1EWDhGT2xZUVJuSXpFZVlmWlpWcUJtZENNODltc0ZCQy1vbmEtRHVLYTcyVmdkRlJPdXpveVJPaFk5WU16ZHN6YTNaMGNXZ1FFR0FKYlNGNQ?oc=5",
+   "image": null
+  },
   {
    "date": "2026-12-27",
    "source": "Firstpost",
@@ -88,17 +96,17 @@
    "why": "Stories of a Journey at Kalakriti Art Gallery features paintings, drawings, etchings and sculptures shaped by memory, place, architecture and…",
    "url": "https://www.thehindu.com/entertainment/art/sumanto-chowdhurys-hyderabad-art-show-celebrates-architecture/article71847830.ece",
    "image": "https://th-i.thgim.com/public/incoming/ioy60t/article71852404.ece/alternates/LANDSCAPE_1200/sumanto%20chowdhury%201.jpeg"
-  },
-  {
-   "date": "2026-12-24",
-   "source": "The Hindu",
-   "headline": "Shashi Kapoor’s son Karan revisits a lost Goa through 200 photographs",
-   "why": "At the Serendipity Arts Festival, photographer Karan Kapoor brings together two decades of photographs capturing Goa through the lens of childhood…",
-   "url": "https://www.thehindu.com/entertainment/art/shashi-kapoors-son-karan-revisits-a-lost-goa-through-200-photographs/article71823578.ece",
-   "image": "https://th-i.thgim.com/public/incoming/csx246/article71852050.ece/alternates/LANDSCAPE_1200/PHOTO-2026-12-16-20-11-38_RGB_1MB.jpg"
   }
  ],
  "wider": [
+  {
+   "date": "2026-12-28",
+   "source": "The Art Newspaper",
+   "headline": "The most exciting museum openings in 2027",
+   "why": "A new outpost of the Centre Pompidou, the long-awaited reopening of the Pergamon Museum and a new home for the world's biggest museum of the American…",
+   "url": "https://www.theartnewspaper.com/2026/12/28/the-most-exciting-museum-openings-in-2027",
+   "image": "https://cdn.sanity.io/images/cxgd3urn/production/a3776d2db9d180f7907c490cb9f997bc83d0a4e3-3307x2269.jpg?w=140"
+  },
   {
    "date": "2026-12-27",
    "source": "The Art Newspaper",
@@ -186,14 +194,6 @@
    "why": "Six New York exhibitions opened new conversations on the expansiveness of Black art and its critical discourse",
    "url": "https://www.artnews.com/list/art-news/artists/2026-the-year-in-black-art-1234811569/",
    "image": "https://www.artnews.com/wp-content/uploads/2026/12/BB1613-copy.jpeg?w=1024"
-  },
-  {
-   "date": "2026-12-24",
-   "source": "ARTnews",
-   "headline": "At the Frick, An “Indigenous Intervention” Goes Beyond Tired Tropes",
-   "why": "Kent Monkman’s campy paintings understand that identity is currency.",
-   "url": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
-   "image": "https://www.artnews.com/wp-content/themes/vip/pmc-artnews-2019/assets/public/lazyload-fallback.gif"
   }
  ]
 }
